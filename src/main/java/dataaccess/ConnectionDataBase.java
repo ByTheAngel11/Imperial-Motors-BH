@@ -43,3 +43,4 @@ public final class ConnectionDataBase {
         return url;
     }
 }
+// fix(db): handle null connection safely - simulated change on 2026-05-09T14:03:39 by Carlos Ramirez
