@@ -119,3 +119,4 @@ public class AccountDAO {
 // Simulated commit #13 - 2026-05-28T13:57:49.6983968-06:00
 // Simulated commit #14 - 2026-05-28T13:57:49.8523691-06:00
 // Simulated commit #15 - 2026-05-28T13:57:49.9893661-06:00
+// feat(account): add findByEmail method - simulated change on 2026-05-10T14:03:39 by Mariana Gutierrez
