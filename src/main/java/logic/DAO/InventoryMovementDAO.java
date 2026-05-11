@@ -218,3 +218,4 @@ public class InventoryMovementDAO {
         return movement;
     }
 }
+// fix(inventory): correct movement type handling - simulated change on 2026-05-11T14:03:39 by Diego Torres
