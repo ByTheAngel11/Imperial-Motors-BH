@@ -93,4 +93,4 @@ public class UserDAO {
         user.setDeletedAt(rs.getObject("deleted_at", LocalDateTime.class));
         return user;
     }
-}
+}// chore(user): add javadoc comments - simulated change on 2026-05-12T14:03:39 by Lucia Perez
