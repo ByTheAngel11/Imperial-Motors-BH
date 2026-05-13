@@ -246,3 +246,4 @@ public class VehicleDAO {
         return vehicle;
     }
 }
+// perf(vehicle): improve query performance - simulated change on 2026-05-13T14:03:39 by Ana Lopez
