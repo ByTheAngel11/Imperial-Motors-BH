@@ -75,4 +75,4 @@ public class AccountDTO {
     public void setDeletedAt(LocalDateTime deletedAt) {
         this.deletedAt = deletedAt;
     }
-}
+}// docs(account): document fields and validation rules - simulated change on 2026-05-14T14:03:39 by Carlos Ramirez
