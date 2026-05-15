@@ -46,3 +46,4 @@ public class InventoryMovementDTO {
     public void setCreatedAt(LocalDateTime createdAt) { this.createdAt = createdAt; }
 }
 
+// feat(inventory): normalize movement DTO - simulated change on 2026-05-15T14:03:39 by Mariana Gutierrez
