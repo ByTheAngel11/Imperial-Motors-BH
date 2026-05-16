@@ -75,4 +75,4 @@ public class UserDTO {
     public void setDeletedAt(LocalDateTime deletedAt) {
         this.deletedAt = deletedAt;
     }
-}
+}// fix(user): trim user name on input - simulated change on 2026-05-16T14:03:39 by Diego Torres
