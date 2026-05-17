@@ -113,3 +113,4 @@ public class VehicleDTO {
     }
 }
 
+// feat(vehicle): add mileage field - simulated change on 2026-05-17T14:03:39 by Lucia Perez
