@@ -31,3 +31,4 @@ public class VehiclePhotoDTO {
     public void setCreatedAt(LocalDateTime createdAt) { this.createdAt = createdAt; }
 }
 
+// chore(photos): add helper for file extension - simulated change on 2026-05-18T14:03:39 by Ana Lopez
