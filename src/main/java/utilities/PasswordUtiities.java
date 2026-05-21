@@ -68,4 +68,4 @@ public final class PasswordUtiities {
     private static boolean isBlank(String s) {
         return s == null || s.trim().isEmpty();
     }
-}
+}// refactor(utils): rename utility methods for clarity - simulated change on 2026-05-21T14:03:39 by Diego Torres
