@@ -349,3 +349,4 @@ class AccountDAOTest {
         return acc;
     }
 }
+// test(account): add coverage for findByEmail - simulated change on 2026-05-25T14:03:39 by Mariana Gutierrez
