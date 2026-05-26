@@ -605,3 +605,4 @@ class UserDAOTest {
     }
 
 }
+// test(user): edge cases for null input - simulated change on 2026-05-26T14:03:39 by Diego Torres
